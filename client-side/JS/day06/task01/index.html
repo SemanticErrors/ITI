@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sortable Employee Table</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <section>
+        <h2>Add New Employee</h2>
+        <form id="employeeForm">
+            <input type="text" id="name" placeholder="Name" required>
+            <input type="text" id="position" placeholder="Position" required>
+            <input type="text" id="office" placeholder="Office" required>
+            <input type="number" id="age" placeholder="Age" required>
+            <input type="date" id="startDate" required>
+            <button type="submit">Add</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Employee Table</h2>
+        <table id="employeeTable">
+            <thead>
+                <tr>
+                    <th onclick="sortTable('name', this)">
+                        Name <span class="sort-icon"></span>
+                    </th>
+                    <th onclick="sortTable('position', this)">
+                        Position <span class="sort-icon"></span>
+                    </th>
+                    <th onclick="sortTable('office', this)">
+                        Office <span class="sort-icon"></span>
+                    </th>
+                    <th onclick="sortTable('age', this)">
+                        Age <span class="sort-icon"></span>
+                    </th>
+                    <th onclick="sortTable('startDate', this)">
+                        Start Date <span class="sort-icon"></span>
+                    </th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+    <script src="./src/data.js"></script>
+    <script src="./src/form.js"></script>
+</body>
+
+</html>

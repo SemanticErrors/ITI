@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <style>
+        .slider {
+            width: 100%;
+            height: 300px;
+            margin: auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        .slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: none;
+        }
+        .controls {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .slider-button {
+            margin: 5px;
+            padding: 6px 12px;
+            font-size: 14px;
+        }
+        .odd { 
+            color: red; 
+        }
+        .even { 
+            color: blue;
+        }
+        .hidden { 
+            display: none;
+        }
+        .class-a { 
+            border: 1px solid black; 
+        }
+        .class-b { 
+            background: pink; 
+        }
+        .card { 
+            border: 1px solid #ccc;
+            padding: 10px;
+             margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>DOM</h1>
+   
+    <div>
+        <button onclick="countDivs()">Log Divs Count</button>
+        <button onclick="firstDivInnerHtml()">Log first div innerHtml</button>
+        <p id="my-p">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Earum consectetur tempora distinctio voluptates omnis cupiditate ipsa deserunt alias? Expedita officia velit eaque ex nemo recusandae? Pariatur, laudantium nulla. Aut, et.
+        </p>
+        <button onclick="changeMyP()">Change #my-p</button>
+        <button onclick="updateMyP()">update #my-p</button>
+    </div>
+   
+    <div class="target-div">
+        <h2>This is target div</h2>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis placeat itaque, aliquid a perferendis quibusdam, temporibus labore optio sequi ducimus architecto nihil aut earum delectus nulla nemo totam, obcaecati est?
+        </p>
+        <button onclick="logTargetDivNodeName()">log target-div nodename</button><br><br>
+    </div>
+   
+    <div>
+        <form id="form">
+            <label>Email:</label>
+            <input type="email" name="user-email" placeholder="Enter email">
+            <br><br>
+
+            <label>Username:</label>
+            <input type="text" id="text-input" placeholder="Enter name">
+            <br><br>
+
+            <label for="country">Choose a country:</label>
+            <select id="country">
+                <option value="">Select a country</option>
+                <option value="eg">Egypt</option>
+                <option value="fr">Italy</option>
+                <option value="us">USA</option>
+            </select>
+            <br><br>
+
+            <button type="button" onclick="setEmailDefaults()">email input defaults</button>
+            <button type="button" onclick="checkAndSetName()">Check & Set name attribute</button>
+            <button type="button" onclick="setNamePlaceholder()">Set name input field Placeholder</button>
+            <button type="button" onclick="checkEmailRequired()">Check email Required</button>
+            <button type="button" onclick="showSelectedCountry()">Show Selected Country</button>
+            <button type="button" onclick="logCountryOptions()">Log Countries Options</button>
+            <button type="button" onclick="selectEgypt()">Select Egypt Conuntry</button>
+            <button type="button" onclick="askUserAndSelect()">Select by Text</button>
+
+
+
+        </form>
+    </div>
+    <div>
+        <h2>Image Silder</h2>
+        <div class="slider">
+            <img src="https://images.pexels.com/photos/126271/pexels-photo-126271.jpeg">
+            <img src="https://images.pexels.com/photos/620337/pexels-photo-620337.jpeg">
+            <img src="https://images.pexels.com/photos/994605/pexels-photo-994605.jpeg">
+            <img src="https://images.pexels.com/photos/19860848/pexels-photo-19860848.jpeg">
+        </div>
+        <div class="controls">
+            <button class="slider-button" onclick="prevSlide()">Prev</button>
+            <button class="slider-button" onclick="nextSlide()">Next</button>
+            <button class="slider-button" onclick="startSlider()">Start</button>
+            <button class="slider-button" onclick="stopSlider()">Stop</button>
+        </div>
+    </div>
+
+    <div id="div-2" style="border:1px solid #999; padding:10px; margin:10px 0;">
+        <p>content of div-2</p>
+    </div>
+
+    <div>
+        <button onclick="replaceDiv2Content()">Replace innerHTML</button>
+        <button onclick="manageClasses()">Manage classes</button>
+        <button onclick="toggleHiddenTwice()">Toggle hidden twice</button>
+        <button onclick="addDynamicBox()">Add Dynamic Box</button>
+        <button onclick="insertParagraphBefore()">Insert Paragraph Before</button>
+        <button onclick="insertSpanAfter()">Insert Span After</button>
+        <button onclick="appendAndRemove()">2Append & Remove</button>
+        <button onclick="appendToWrapper()">Append to Wrapper</button>
+        <button onclick="cloneDiv2()">Clone div-2</button>
+    </div>
+
+    <div id="wrapper" style="border:1px dashed #666; padding:10px; margin:10px 0;">
+        <p id="first">First</p>
+        <p id="second">Second</p>
+    </div>
+
+
+    <script src="./src/main.js"></script>
+</body>
+</html>

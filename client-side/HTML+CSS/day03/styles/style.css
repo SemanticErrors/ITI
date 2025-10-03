@@ -1,0 +1,212 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fdfdfd;
+    color: #333;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    max-width: 1000px;
+    margin: auto;
+    border: 1px solid #ddd;
+}
+
+.header {
+    grid-column: 1 / -1;
+    background: orange;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.sidebar {
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin: 15px 0 10px;
+    color: orange;
+}
+
+.lang {
+    margin: 10px 0;
+}
+
+progress {
+    width: 100%;
+    height: 20px;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+progress::-webkit-progress-bar {
+    background-color: #eee;
+    border-radius: 0;
+}
+
+.english::-webkit-progress-value {
+    background: orange;
+}
+
+.german::-webkit-progress-value {
+    background: #4da6ff;
+}
+
+.spanish::-webkit-progress-value {
+    background: red;
+}
+
+.english::-moz-progress-bar {
+    background: orange;
+}
+
+.german::-moz-progress-bar {
+    background: #4da6ff;
+}
+
+.spanish::-moz-progress-bar {
+    background: red;
+}
+
+.skills {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    flex-wrap: nowrap;
+}
+
+.skill {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.skill::before {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: #f4f4f4;
+    border-radius: 50%;
+}
+
+.skill span {
+    position: relative;
+    font-size: 12px;
+    font-weight: bold;
+    color: #333;
+}
+
+.python {
+    background: conic-gradient(orange 0% 40%, #ddd 90%);
+}
+
+.javascript {
+    background: conic-gradient(#4da6ff 0% 60%, #ddd 80%);
+}
+
+.docker {
+    background: conic-gradient(red 0% 100%, #ddd 95%);
+}
+
+.react {
+    background: conic-gradient(#32cd32 0% 70%, #ddd 70%);
+}
+
+.content {
+    padding: 20px;
+}
+
+.section-title {
+    background: orange;
+    color: white;
+    padding: 5px;
+    margin: 15px 0;
+}
+
+.entry {
+    margin-bottom: 12px;
+}
+
+.entry b {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.social p {
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.social i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.footer-bar {
+    grid-column: 1 / -1;
+    display: flex;
+    height: 20px;
+}
+
+.footer-bar div {
+    flex: 1;
+}
+
+.footer-bar div:nth-child(1) {
+    background: orange;
+}
+
+.footer-bar div:nth-child(2) {
+    background: red;
+}
+
+.footer-bar div:nth-child(3) {
+    background: gold;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-img {
+        margin-bottom: 15px;
+    }
+
+    .skills {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+}

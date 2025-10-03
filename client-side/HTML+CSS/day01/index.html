@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Task</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="grid">
+    <article class="card card--img">
+      <div class="card__media" role="img" aria-label="صورة توضيحية"></div>
+      <div class="card__body">
+        <h3 class="card__title">كرت بصورة خلفية</h3>
+        <p class="card__text">جرّب تمرر الماوس: الصورة تطلع لفوق شوية وتلف لفّة بسيطة.</p>
+        <a class="card__cta" href="#" aria-label="اقرأ المزيد">اقرأ المزيد</a>
+
+        <div class="inner-flex">
+          عنصر داخلي بمحاذاة Flex
+        </div>
+      </div>
+    </article>
+
+    <article class="card card--linear">
+      <div class="card__media" aria-hidden="true"></div>
+      <div class="card__body">
+        <h3 class="card__title">كرت بخلفية Linear Gradient</h3>
+        <p class="card__text">الصندوق الأخضر هيعمل Skew على الهوفر. ركّز على الحدود العريضة.</p>
+        <a class="card__cta btn-outline" href="#">تفاصيل</a>
+
+        <div class="inner-flex">
+          skew(6deg, 3deg)
+        </div>
+      </div>
+    </article>
+
+    <article class="card card--radial">
+      <div class="card__media" aria-hidden="true"></div>
+      <div class="card__body">
+        <h3 class="card__title">كرت بخلفية Radial Gradient</h3>
+        <p class="card__text">على الهوفر: الكرت كله يصغر سنة والشادو يزيد (elevation).</p>
+        <a class="card__cta" href="#">تواصل</a>
+
+        <div class="inner-flex">
+          Flex Center + Border
+        </div>
+      </div>
+    </article>
+  </main>
+
+</body>
+</html>

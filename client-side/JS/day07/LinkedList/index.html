@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linked List</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="container-fluid py-4">
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-10">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h1 class="text-center mb-4">Linked List</h1>
+                        
+                        <div class="row justify-content-center mb-4">
+                            
+                            <div class="col-12 col-md-10">
+
+                                <div class="card bg-light">
+                                    <div class="card-body">
+
+                                        <div class="row g-3 justify-content-center">
+                                            <div class="col-12 text-center">
+                                                <div class="d-inline-flex align-items-center gap-3">
+                                                    <label for="valueInput" class="form-label mb-0">Value:</label>
+                                                    <input type="number" class="form-control" id="valueInput" 
+                                                           placeholder="Enter value" min="0" max="999" style="width: 300px;">
+                                                </div>
+                                            </div>
+
+                                            <div class="col-12 text-center">
+                                                <div class="d-flex flex-wrap gap-2 justify-content-center">
+                                                    <button id="addFrontBtn" class="btn btn-primary">Add Front</button>
+                                                    <button id="addBackBtn" class="btn btn-primary">Add Back</button>
+                                                    <button id="popFrontBtn" class="btn btn-danger">Pop Front</button>
+                                                    <button id="popBackBtn" class="btn btn-danger">Pop Back</button>
+                                                    <button id="reverseBtn" class="btn btn-warning">Reverse</button>
+                                                </div>
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="visualization p-4 mb-3" id="visualization">
+                            <div class="empty-message">Empty list</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./src/app.js"></script>
+</body>
+</html>

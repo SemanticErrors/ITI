@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h2>BOM</h2>
+    
+        <button onclick="openWindowThenCloseIt()">Open Window</button>
+        <button onclick="alertUserAgent()">User Agent</button>
+        <button onclick="isBrowserOnline()">Online Status</button>
+        <button onclick="reloadAfter(5000)">Reload after 5 sec</button>
+        <button onclick="backOnePage()">Back One Page</button>
+        <button onclick="forwardOnePage()">Forward One Page</button>
+        <div>
+            <h3>Screen Data</h3>
+            <button onclick="getScreenData()">Get Screen Data</button>
+            <div id="screenSize"></div>
+        </div>
+        <div>
+            <h3>Hyper Link Change</h3>
+            <div>
+                <a id="hyperLink" href="#">Home</a>
+            </div>
+            <button onclick="hyperLinkChange()">change Link</button>
+            <button onclick="hyperLinkCancel()">Cancel</button>
+        </div>
+        <div>
+            <h3>Update Page Title</h3>
+            <button onclick="updateTitle()">Time Title</button>
+            <button onclick="updateTitleStop()">Stop</button>
+        </div>
+        <div>
+            <h3>Dialog</h3>
+            <button onclick="askUSer()">click</button>
+        </div>
+    </div>
+   
+    <hr>
+   
+    <div id="dom">
+        <h2>DOM</h2>
+        <div>
+            <h3>Names</h3>
+            <ul id="names">
+                <li id="f_list">Zeyad</li>
+                <li>Youssef</li>
+            </ul>
+
+            <h3>Positions</h3>
+            <ul>
+                <li>SWE</li>
+                <li>DEVOPS</li>
+            </ul>
+        </div>
+
+        <button onclick="logFirstList()">log list</button>
+        <button onclick="logBodyChilds()">log body</button>
+        <button onclick="logDomChildren()">parent childnodes</button>
+        <div>
+            <h3>Explaining firstChild and firstChildElement on DOM Container</h3>
+            <button onclick="firstChildsEx()">log exmaples</button>
+            <button onclick="explainChildsConcepts()">explain</button> <br><br>
+        </div>
+        <p>The first button</p>
+        <button onclick="listNames()">Names inside List</button>
+        <button onclick="logSiblings()">log names li sibilings</button>
+        <button oncanplay="traverseList()">log traversing with nextSibiling</button>
+        <button onclick="countDomElementChildren()">Count dom container Element Children</button>
+        <div>
+            <h3>Form</h3>
+            <form name="regesterationForm">
+                <input type="text" name="username" value="Youssef">
+                <input type="password" name="password" value="12345">
+                <input type="email" name="email" value="test@example.com"><br>
+                <button type="submit">Submit</button>
+            </form>
+            <button onclick="logFormInputs()">Show Form Inputs</button>
+            <button onclick="logForms()">Log Forms</button>
+        </div>
+        <div>
+            <h3>Images</h3>
+            <img src="https://images.pexels.com/photos/1658967/pexels-photo-1658967.jpeg" width="80">
+            <img src="https://images.pexels.com/photos/983988/pexels-photo-983988.jpeg" width="200">
+            <img src="https://images.pexels.com/photos/20937733/pexels-photo-20937733.jpeg" width="300">
+            <br><br>
+            <button onclick="logImages()">Log Images</button>
+            <button onclick="filterLargeImages()">Filter Images (width > 100px)</button>
+            <br><br>
+        </div>
+        <button onclick="disableFormInputs()">Disable Form Inputs</button>
+
+    </div>
+
+    <script src="src/bom.js"></script>
+    <script src="src/dom.js"></script>
+</body>
+</html>
